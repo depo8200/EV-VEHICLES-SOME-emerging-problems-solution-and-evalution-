@@ -1,0 +1,23 @@
+temperature_celsius =float(input("enter temperature in celcius:"))
+
+if temperature_celsius <=35:
+   status ="cool"
+   suggestion ="battery temperature is safe.continue driving."
+
+elif temperature_celsius <=45:
+  status ="Moderate"
+  suggestion =" temperature is normal. Drive carefully."
+
+elif temperature_celsius <=55:
+   status ="high"
+   suggestion ="battery is heating up.reduce speed."
+
+elif temperature_celsius <=65:
+ status="risky"
+ suggestion="stop the car soon and let battery cool."
+else:
+ status="critical"
+ suggestion="STOP IMMEDIATELY! battery overheating."
+
+print("\n Battery status:",status)
+print("suggestion:",suggestion)
